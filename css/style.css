@@ -182,7 +182,15 @@ header{
 .featuredBox p{
   margin-bottom: 60px;
 }
+footer{
+  width: 100vw;
+  height: 20vh;
+  background-color: black;
+}
 
+footer p{
+  color: white;
+}
 
 
 
